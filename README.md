@@ -4,18 +4,18 @@
 
 ---
 
-# mto - mojiretsu wo tanjun ni okikae masu.
+# telegram
 
 ### このプロジェクトの本体である辞書 (/ 内)
 - kana-jisyo
 - kanji-jisyo
 
 ### 本体を説明するための付属品 (docs/ 内)
-- docs/mto.js, index.html, style.css (画面を構成するため)
+- docs/telegram.js, index.html, style.css (画面を構成するため)
 - docs/dic-kana.js, dic-kanji.js (本体の辞書を変換したもので中身は JSON)
 
 ### 使い方
-こちらの [ページ](https://uakms.github.io/mto/) に移動して適当な文字列を変換して遊んでみてください。
+こちらの [ページ](https://uakms.github.io/telegram/) に移動して適当な文字列を変換して遊んでみてください。
 
 変換辞書作成の都合上、目的の結果を得るためには一筋縄ではいきません。以下にその変換手順を書いておきます。
 
@@ -56,8 +56,8 @@ GUI 的なものについては、C# で Windows Forms 版、Ruby の Sinatra �
 辞書を自分の好きなように編集して東京弁に変換したり、植物名や国名を カタカナ⇔漢字 変換したりして遊んでください。この辞書を編集する過程でその知識が身につきます (実はそれが目的かも)。
 
 ### 追記
-Heroku の無料 dyno の範囲では月末に停止してしまうことが多くなってきました。利用者が増えたのは嬉しいのですが、JavaScript が利用できない場合を除き、Heroku 版ではなく [GitHub Pages 版](https://uakms.github.io/mto/)の利用をお願いします。
+Heroku の無料 dyno の範囲では月末に停止してしまうことが多くなってきました。利用者が増えたのは嬉しいのですが、JavaScript が利用できない場合を除き、Heroku 版ではなく [GitHub Pages 版](https://uakms.github.io/telegram/)の利用をお願いします。
 
-2022 年 11 月 28 日に mto.herokuapp.com でのサービスは終了しました。
+2022 年 11 月 28 日に telegram.herokuapp.com でのサービスは終了しました。
 
 2022 年 10 月 01 日より、こちらのページへリダイレクトするようにしました。およそ 2 カ月間のリダイレクト処理ののち、Heroku のアドレスは消滅します。
